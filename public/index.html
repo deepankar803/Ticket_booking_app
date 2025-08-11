@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sports Event Ticket Booking</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="heading-container">
+    <h1>Sports Event Ticketing</h1>
+    <p>Book match or event tickets</p>
+</div>
+
+
+
+  <main class="container main-grid">
+    <section class="panel seat-panel" aria-labelledby="seatmap-heading">
+      <h2 id="seatmap-heading">Select Seats</h2>
+      <div class="screen">SCREEN</div>
+      <div id="seatmap" class="seatmap" role="grid" aria-label="Seat map"></div>
+
+      <div class="controls">
+        <div class="selected-info">Selected: <span id="selectedCount">0</span></div>
+        <button id="bookBtn" class="btn primary" disabled>Confirm Booking</button>
+      </div>
+    </section>
+
+    <aside class="panel booking-panel" aria-labelledby="booking-heading">
+      <h2 id="booking-heading">Booking</h2>
+      <form id="bookingForm" onsubmit="return false;">
+        <label>Full name
+          <input id="name" type="text" placeholder="Full name" required>
+        </label>
+
+        <label>Event
+          <select id="event">
+            <option value="Match A">Cricket Premier League Final - 2025-09-15</option>
+            <option value="Match B">Basketball All-Star Game - 2025-08-20</option>
+            <option value="Match C">Hockey World Cup Match - 2025-10-05</option>
+            <option value="Match D">Kabaddi Pro League Semi-Final - 2025-10-28</option>
+            <option value="Match E">Badminton Open Tournament - 2025-11-10</option>
+            <option value="Match F">Tennis Grand Slam – Finals - 2025-10-12</option>
+            <option value="Match G">Marathon Championship - 2025-11-03</option>
+            <option value="Match H">Athletics Track & Field Meet - 2025-11-18</option>
+            
+
+          </select>
+        </label>
+
+        <div class="note">Tip: click seats to select. Use keyboard: Tab + Enter.</div>
+
+        <div id="bookingResult" class="booking-result" hidden>
+          <h3>Booking Confirmed</h3>
+          <div id="bookingInfo"></div>
+          <img id="qrImg" alt="QR code" />
+          <button id="printBtn" type="button" class="btn">Print Ticket</button>
+        </div>
+      </form>
+    </aside>
+  </main>
+
+  <footer class="site-footer">
+    
+  </footer>
+
+  <script src="app.js" type="module"></script>
+  <!-- Footer Section -->
+<footer>
+  <div class="footer-content">
+    <p>&copy; 2025 Sports Event Ticketing. All rights reserved.</p>
+    <div class="social-icons">
+      <a href="#"><i class="fab fa-facebook-f"></i></a>
+      <a href="#"><i class="fab fa-twitter"></i></a>
+      <a href="#"><i class="fab fa-instagram"></i></a>
+    </div>
+  </div>
+</footer>
+
+<!-- Add Font Awesome for icons -->
+<script src="https://kit.fontawesome.com/f1dfce2c5f.js" crossorigin="anonymous"></script>
+
+</body>
+
+</html>
